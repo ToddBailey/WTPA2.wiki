@@ -4,7 +4,7 @@ TODO before release:
 
 ## Programming:
 
-* [ ] Update bootloader from SD card to audio
+* [x] Update bootloader from SD card to audio
 * [ ] Manual control scheme solidified
 * [ ] MIDI control scheme includes all new features
 
