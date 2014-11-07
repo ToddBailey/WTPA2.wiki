@@ -15,5 +15,6 @@ TODO before release:
 * [ ] Tap remaining plastic
 * [ ] Program AVRs
 * [ ] Make sure kit bags have correct number of 1N4007s
+* [ ] Make sure to put 5v CV mod on forum or in FAQ
 
 
