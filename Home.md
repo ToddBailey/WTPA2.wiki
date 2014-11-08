@@ -10,6 +10,8 @@ TODO before release:
 * [ ] Update sample format to include sample rate
 * [ ] Import and export tools from WTPA audio to AIFF
 * [ ] Finish inclusion of DPCM playback 
+* [ ] Squash all granularity / windowed playback related bugs
+* [ ] Maybe implement granular "piano"
 
 ### Physical:
 
