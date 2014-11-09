@@ -6,11 +6,11 @@ TODO before release:
 
 * [x] Update bootloader from SD card to audio
 * [x] Manual control scheme solidified
-* [ ] MIDI control scheme includes all new features
+* [ ] MIDI control scheme includes new features
 * [ ] Update sample format to include sample rate
 * [ ] Import and export tools from WTPA audio to AIFF
 * [ ] Finish inclusion of DPCM playback 
-* [ ] Squash all granularity / windowed playback related bugs
+* [x] Squash all granularity / windowed playback related bugs (I think this is done at least...)
 * [ ] Maybe implement granular "piano"
 
 ### Physical:
